@@ -1,0 +1,12 @@
+pull_request_rules:
+  - name: PUB-MARKER rule-alpha
+    conditions:
+      - label = PUB-MARKER-never-matches
+    actions:
+      label:
+        add:
+          - PUB-MARKER
+queue_rules:
+  - name: PUB-MARKER-queue
+    merge_conditions:
+      - check-success = PUB-MARKER-check
