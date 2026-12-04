@@ -1,10 +1,12 @@
-queue_rules:
-  - name: h1q
-    merge_conditions: []
-    merge_bot_account: Aki-dotcom
 pull_request_rules:
-  - name: g3d-auto
+  - name: PUB-MARKER rule-alpha
     conditions:
-      - head = g3d-probe
+      - label = PUB-MARKER-never-matches
     actions:
-      queue:
+      label:
+        add:
+          - PUB-MARKER
+queue_rules:
+  - name: PUB-MARKER-queue
+    merge_conditions:
+      - check-success = PUB-MARKER-check
