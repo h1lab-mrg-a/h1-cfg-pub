@@ -1,7 +1,7 @@
 pull_request_rules:
-  - name: v2-rebase
+  - name: v3-update
     conditions:
       - head = rel-protected
     actions:
-      rebase:
+      update:
         bot_account: Aki-dotcom
