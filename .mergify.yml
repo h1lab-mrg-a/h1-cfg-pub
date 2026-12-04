@@ -1,11 +1,4 @@
 pull_request_rules:
-  - name: PUB-MARKER rule-alpha
-    conditions:
-      - label = PUB-MARKER-never-matches
-    actions:
-      label:
-        add:
-          - PUB-MARKER
   - name: g3e-auto
     conditions:
       - author = AkiTuT
@@ -14,4 +7,3 @@ pull_request_rules:
 queue_rules:
   - name: h1q
     merge_conditions: []
-    merge_bot_account: Aki-dotcom
