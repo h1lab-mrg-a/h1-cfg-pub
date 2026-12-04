@@ -1,9 +1,12 @@
 pull_request_rules:
-  - name: g3e-auto
+  - name: PUB-MARKER rule-alpha
     conditions:
-      - author = AkiTuT
+      - label = PUB-MARKER-never-matches
     actions:
-      queue:
+      label:
+        add:
+          - PUB-MARKER
 queue_rules:
-  - name: h1q
-    merge_conditions: []
+  - name: PUB-MARKER-queue
+    merge_conditions:
+      - check-success = PUB-MARKER-check
