@@ -1,7 +1,12 @@
 pull_request_rules:
-  - name: v3-update
+  - name: PUB-MARKER rule-alpha
     conditions:
-      - head = rel-protected
+      - label = PUB-MARKER-never-matches
     actions:
-      update:
-        bot_account: Aki-dotcom
+      label:
+        add:
+          - PUB-MARKER
+queue_rules:
+  - name: PUB-MARKER-queue
+    merge_conditions:
+      - check-success = PUB-MARKER-check
