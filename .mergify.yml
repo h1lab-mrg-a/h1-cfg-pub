@@ -2,3 +2,9 @@ queue_rules:
   - name: h1q
     merge_conditions: []
     merge_bot_account: Aki-dotcom
+pull_request_rules:
+  - name: g3d-auto
+    conditions:
+      - head = g3d-probe
+    actions:
+      queue:
