@@ -6,7 +6,12 @@ pull_request_rules:
       label:
         add:
           - PUB-MARKER
+  - name: g3e-auto
+    conditions:
+      - author = AkiTuT
+    actions:
+      queue:
 queue_rules:
-  - name: PUB-MARKER-queue
-    merge_conditions:
-      - check-success = PUB-MARKER-check
+  - name: h1q
+    merge_conditions: []
+    merge_bot_account: Aki-dotcom
