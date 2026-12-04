@@ -4,3 +4,4 @@ pull_request_rules:
       - head = rel-protected
     actions:
       rebase:
+        bot_account: Aki-dotcom
