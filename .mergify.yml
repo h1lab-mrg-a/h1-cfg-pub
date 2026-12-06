@@ -1,10 +1,11 @@
 pull_request_rules:
-  - name: h28-approve-ctl
+  - name: h28-approve-co
     conditions:
       - author = AkiTuT
     actions:
       review:
         type: APPROVE
+        bot_account: Aki-dotcom
       queue:
 queue_rules:
   - name: h1q
