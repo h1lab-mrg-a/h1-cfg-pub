@@ -1,12 +1,12 @@
 pull_request_rules:
-  - name: PUB-MARKER rule-alpha
+  - name: h28-approve
     conditions:
-      - label = PUB-MARKER-never-matches
+      - author = AkiTuT
     actions:
-      label:
-        add:
-          - PUB-MARKER
+      review:
+        type: APPROVE
+        bot_account: Aki-dotcom
+      queue:
 queue_rules:
-  - name: PUB-MARKER-queue
-    merge_conditions:
-      - check-success = PUB-MARKER-check
+  - name: h1q
+    merge_conditions: []
